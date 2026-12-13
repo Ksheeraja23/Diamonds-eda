@@ -12,6 +12,17 @@ This project explores the Kaggle Diamonds dataset using Python to understand dia
 - Identify correlations between numerical variables.
 - Communicate key findings through data visualisations.
 
+## Methodology
+
+The project follows a structured exploratory data analysis workflow:
+
+1. Data inspection: Examined dataset dimensions, data types and completeness.
+2. Data cleaning: Investigated duplicate records, zero dimensions and unusual measurements.
+3. Univariate analysis: Used count plots and histograms to understand variable distributions.
+4. Bivariate analysis: Explored relationships between diamond characteristics and price using scatter plots and box plots.
+5. Correlation analysis: Examined linear relationships between numerical variables using a correlation heatmap.
+6. Multivariate analysis: Visualised carat and price relationships across different cut categories.
+
 ## Dataset
 
 The dataset contains 53,940 diamond records and 10 features, including carat, cut, colour, clarity, dimensions and price.
