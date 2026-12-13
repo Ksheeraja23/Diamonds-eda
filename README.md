@@ -40,6 +40,8 @@ Source: [Kaggle Diamonds Dataset](https://www.kaggle.com/datasets/shivam2503/dia
 ## Key Findings
 
 - Carat has a strong positive correlation with price (0.92).
+  <img width="615" height="423" alt="Screenshot 2026-12-13 152010" src="https://github.com/user-attachments/assets/9c2a9753-239b-4b20-bd0a-95b9bdab1ea7" />
+
 - The relationship between carat and price is positive and non-linear.
 - Physical diamond dimensions are also strongly correlated with price.
   <img width="608" height="416" alt="Screenshot 2026-12-13 152100" src="https://github.com/user-attachments/assets/6046bd01-109c-4115-8cf1-d2ce1de1f802" />
